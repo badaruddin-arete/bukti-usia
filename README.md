@@ -1,6 +1,6 @@
 # Bukti Usia: prototipe kedaulatan data dengan tanda tangan digital
 
-![tests](https://github.com/badaruddin-arete/bukti-usia/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/badaruddin-arete/bukti-usia/actions/workflows/tests.yml/badge.svg) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25018290.svg)](https://doi.org/10.5281/zenodo.25018290)
 
 Studi *Value Sensitive Design* tentang verifikasi usia: bagaimana sebuah platform memenuhi kewajiban memverifikasi usia pengguna tanpa mengumpulkan lebih dari yang perlu?
 
