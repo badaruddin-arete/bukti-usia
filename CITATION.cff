@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Bila karya ini dipakai dalam publikasi atau pekerjaan lain, kutip menurut
+  metadata berikut. Kode sumber berlisensi MIT; dokumentasi dan diagram
+  berlisensi CC BY 4.0.
+type: software
+title: "Bukti Usia: prototipe kedaulatan data dengan tanda tangan digital"
+abstract: >-
+  Prototipe verifikasi usia berbasis tanda tangan digital dan studi Value
+  Sensitive Design tentang minimisasi data. Kode sumber berlisensi MIT;
+  dokumentasi dan diagram berlisensi CC BY 4.0.
+authors:
+  - family-names: Badaruddin
+    given-names: "M."
+    alias: badaruddin-arete
+version: "1.1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/badaruddin-arete/bukti-usia"
+doi: "10.5281/zenodo.25018289"

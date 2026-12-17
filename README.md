@@ -1,6 +1,6 @@
 # Bukti Usia: prototipe kedaulatan data dengan tanda tangan digital
 
-![tests](https://github.com/badaruddin-arete/bukti-usia/actions/workflows/tests.yml/badge.svg) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25018290.svg)](https://doi.org/10.5281/zenodo.25018290)
+![tests](https://github.com/badaruddin-arete/bukti-usia/actions/workflows/tests.yml/badge.svg) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25018289.svg)](https://doi.org/10.5281/zenodo.25018289)
 
 Studi *Value Sensitive Design* tentang verifikasi usia: bagaimana sebuah platform memenuhi kewajiban memverifikasi usia pengguna tanpa mengumpulkan lebih dari yang perlu?
 
@@ -119,4 +119,13 @@ python -m pytest
 
 ## Lisensi
 
-All rights reserved. Kode ini dapat dibaca dan dipelajari, tetapi tidak boleh disalin atau dipakai ulang tanpa izin tertulis.
+Repositori ini berlisensi ganda:
+
+| Cakupan | Lisensi | Berkas |
+|---|---|---|
+| Kode sumber (`bukti_usia/`, `demo.py`, `tests/`, `requirements.txt`, `.github/workflows/`) | [MIT](LICENSE) | `LICENSE` |
+| Dokumentasi dan diagram (`README.md`, `docs/`) | [CC BY 4.0](LICENSE-CONTENT) | `LICENSE-CONTENT` |
+
+Kode boleh dipakai, disalin, diubah, dan disebarkan ulang sesuai syarat MIT. Dokumentasi dan diagram boleh dibagikan dan diadaptasi dengan mencantumkan atribusi kepada M. Badaruddin, memberi tautan ke lisensi, dan menyebut bila ada perubahan. Rujukan peraturan pada bagian Dasar hukum bersumber dari JDIH Kemenkeu dan JDIH Komdigi; salinan pindaiannya tidak didistribusikan ulang di sini. Cara mengutip karya ini ada di `CITATION.cff`.
+
+Karya ini eksplorasi edukatif dan tidak boleh dipakai untuk membuat keputusan tentang orang sungguhan. Catatan ini peringatan penggunaan, bukan syarat tambahan atas kedua lisensi di atas.
